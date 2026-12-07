@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Mukhlis Farhan | 3D &amp; Game Development Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #262b36;
+      --text: #e6e8ee;
+      --muted: #9aa3b2;
+      --accent: #4f8cff;
+      --accent-hover: #74a5ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2.5rem 1.25rem;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2.5rem;
+    }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 0.35rem; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent-hover); }
+    h2 {
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2.75rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #090b0e;
+      border-bottom: 1px solid var(--border);
+    }
+    .media iframe, .media img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+      object-fit: cover;
+    }
+    .media-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .card-body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+    .tag {
+      font-size: 0.75rem;
+      background: rgba(79, 140, 255, 0.14);
+      color: var(--accent-hover);
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+    h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+    .card-body p { color: var(--muted); font-size: 0.94rem; margin-bottom: 0.9rem; }
+    .card-body ul {
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-left: 1.1rem;
+      margin-bottom: 1.1rem;
+    }
+    .card-body li { margin-bottom: 0.35rem; }
+    .card-footer { margin-top: auto; }
+    .btn {
+      display: inline-block;
+      color: var(--accent-hover);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:hover { text-decoration: underline; }
+    .skills-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      font-size: 0.94rem;
+    }
+    .skills-box strong { display: block; margin-bottom: 0.25rem; color: var(--text); }
+    .skills-box span { color: var(--muted); }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Ahmad Mukhlis Farhan</h1>
+      <p class="subtitle">Informatics Undergraduate (S1 Teknik Informatika) &bull; Level Design, 3D Modeling &amp; Technical Support</p>
+      <div class="links">
+        <a href="mailto:mukhfar02@gmail.com">mukhfar02@gmail.com</a>
+        <a href="https://github.com/mukhlisfarhan" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.nexusmods.com/thekillingantidote/mods/952" target="_blank" rel="noopener">Nexus Mods</a>
+      </div>
+    </header>
+
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <!-- Project 1 -->
+      <article class="card">
+        <div class="media">
+          <!-- Replace this placeholder div with <img src="images/bunker-preview.jpg" alt="Clear The Bunker level screenshot"> once you add a clean level screenshot -->
+          <div class="media-placeholder">
+            <strong>Clear The Bunker (Unreal Engine)</strong>
+            <span>Add a clean architectural/level screenshot at <code>images/bunker-preview.jpg</code></span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="tag-row">
+            <span class="tag">Unreal Engine</span>
+            <span class="tag">Level Design</span>
+            <span class="tag">Gameplay Scripting</span>
+          </div>
+          <h3>Clear The Bunker — Custom Facility Level &amp; Mod</h3>
+          <p>Multi-section underground facility level featuring computer data-download objectives, extraction logic, and iterative updates (2,700+ unique downloads, 100+ endorsements).</p>
+          <ul>
+            <li>Built expandable bunker areas and integrated devkit and marketplace assets into a packaged <code>.pak</code> mod.</li>
+            <li>Implemented objective progression requiring data downloads before extraction unlocks.</li>
+            <li>Resolved navmesh, prop collision, enemy hearing, and lighting issues across versions.</li>
+          </ul>
+          <div class="card-footer">
+            <a class="btn" href="https://www.nexusmods.com/thekillingantidote/mods/952" target="_blank" rel="noopener">View on Nexus Mods &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="card">
+        <div class="media">
+          <iframe
+            src="https://www.youtube.com/embed/JqmxapkxcaA"
+            title="Blender Isometric Server Room Time-Lapse"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="card-body">
+          <div class="tag-row">
+            <span class="tag">Blender</span>
+            <span class="tag">3D Environment</span>
+            <span class="tag">Mixamo</span>
+          </div>
+          <h3>Isometric Server Room (Collaborative Build)</h3>
+          <p>Co-created an isometric server room environment in Blender with Iqbal Maulana, integrating two Mixamo-animated characters.</p>
+          <ul>
+            <li>Modeled server racks, room architecture, and props for an isometric camera layout.</li>
+            <li>Combined static scene geometry with rigged character animations.</li>
+          </ul>
+          <div class="card-footer">
+            <a class="btn" href="https://www.youtube.com/watch?v=JqmxapkxcaA" target="_blank" rel="noopener">Watch Time-Lapse on YouTube &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="card">
+        <div class="media">
+          <iframe
+            src="https://www.youtube.com/embed/qjPh_v76Z5Q"
+            title="3D Character Modeling Blender Time-Lapse"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="card-body">
+          <div class="tag-row">
+            <span class="tag">Blender</span>
+            <span class="tag">3D Character Modeling</span>
+          </div>
+          <h3>3D Character Modeling Time-Lapse</h3>
+          <p>End-to-end 3D character modeling workflow recorded in Blender (following tutorial by KeelanJon).</p>
+          <ul>
+            <li>Practiced foundational character blocking, proportions, and mesh construction.</li>
+            <li>Documented full build process via speed-modeling time-lapse.</li>
+          </ul>
+          <div class="card-footer">
+            <a class="btn" href="https://www.youtube.com/watch?v=qjPh_v76Z5Q" target="_blank" rel="noopener">Watch Time-Lapse on YouTube &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <h2>Skills &amp; Background</h2>
+    <div class="skills-box">
+      <div>
+        <strong>3D &amp; Game Engines</strong>
+        <span>Blender, GIMP, Unreal Engine (incl. UE4), Unity, 2D Design, 3D Modeling</span>
+      </div>
+      <div>
+        <strong>Core Technical Areas</strong>
+        <span>Object-Oriented Programming (OOP), Human-Computer Interaction (HCI), PC Troubleshooting &amp; Software Setup</span>
+      </div>
+      <div>
+        <strong>Education &amp; Experience</strong>
+        <span>S1 Teknik Informatika, University of Darussalam Gontor (2023–2027) &bull; Staff, UNIDA Printing Press (2024–2025)</span>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Ahmad Mukhlis Farhan
+    </footer>
+  </div>
+</body>
+</html>
